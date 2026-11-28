@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"The doors here only open one way. They open inward."*
+> 💬 *"I'm not going to let myself get beaten by a jar!"*
 >
-> 🎭 **Crona** — *Soul Eater*
+> 🎭 **Black Star** — *Soul Eater*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
