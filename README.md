@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"That’s ridiculous. People usually have a stereotypical idea or an assumption like that and that’s what creates a blind spot."*
+> 💬 *"It's too soon to give up. We aren't in Hell yet. This world is still worth surviving for."*
 >
-> 🎭 **Donquixote Doflamingo** — *One Piece*
+> 🎭 **Kazuki Kazami** — *The Fruit of Grisaia*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
