@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"How can someone who seeks a reason from another person be right? While you're forcing that reason on someone else, how can you take responsibility?"*
+> 💬 *"Isn't chasing our dream our job right now?"*
 >
-> 🎭 **Koyomi Araragi** — *Monogatari Series: Second Season*
+> 🎭 **Minako Kanou** — *Ultimate Otaku Teacher*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
