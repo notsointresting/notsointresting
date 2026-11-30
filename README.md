@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"It's too soon to give up. We aren't in Hell yet. This world is still worth surviving for."*
+> 💬 *"How can someone who seeks a reason from another person be right? While you're forcing that reason on someone else, how can you take responsibility?"*
 >
-> 🎭 **Kazuki Kazami** — *The Fruit of Grisaia*
+> 🎭 **Koyomi Araragi** — *Monogatari Series: Second Season*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
