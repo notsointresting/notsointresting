@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"I'll do what I want till the end. Cut me down if you want."*
+> 💬 *"From the moment a magus is born, he is someone that has "power". And some day, he will achieve a "greater power". This responsibility was already flowing in his "blood" before he realized this destiny. That is what it means to be born into this world as the child of a magus."*
 >
-> 🎭 **Gray Fullbuster** — *Fairy Tail*
+> 🎭 **Tohsaka Tokiomi** — *Fate/Zero*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
