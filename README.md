@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"From the moment a magus is born, he is someone that has "power". And some day, he will achieve a "greater power". This responsibility was already flowing in his "blood" before he realized this destiny. That is what it means to be born into this world as the child of a magus."*
+> 💬 *"I might ask you to stop regarding Master Jinshi in the same manner in which you might look at a worm."*
 >
-> 🎭 **Tohsaka Tokiomi** — *Fate/Zero*
+> 🎭 **Gaoshun** — *The Apothecary Diaries*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
