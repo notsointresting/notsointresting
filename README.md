@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"I might ask you to stop regarding Master Jinshi in the same manner in which you might look at a worm."*
+> 💬 *"You are coming with me, we are going to hell."*
 >
-> 🎭 **Gaoshun** — *The Apothecary Diaries*
+> 🎭 **Ai Enma** — *Hell Girl*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
