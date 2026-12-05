@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"You are coming with me, we are going to hell."*
+> 💬 *"Killing's easier than you think; you just have to forget how sweet the sugar is."*
 >
-> 🎭 **Ai Enma** — *Hell Girl*
+> 🎭 **Rosso** — *Monster*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
