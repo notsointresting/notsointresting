@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Killing's easier than you think; you just have to forget how sweet the sugar is."*
+> 💬 *"At this point, no matter how I change, the things I've lost won't come back."*
 >
-> 🎭 **Rosso** — *Monster*
+> 🎭 **Yuuji Kazami** — *The Fruit of Grisaia*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
