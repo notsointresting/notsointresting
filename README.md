@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"I knew it. You can't even ask your own zanpakutō its name."*
+> 💬 *"Man fears the darkness, and so he scrapes away at the edges of it with fire. He creates life by diminishing the Darkness."*
 >
-> 🎭 **Abarai Renji** — *Bleach*
+> 🎭 **Rei Ayanami** — *Neon Genesis Evangelion*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
