@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"A heart's a heavy burden."*
+> 💬 *"No matter how strong, for a human to fight a monster means he has submerged his humanity and transformed himself into a greater monster."*
 >
-> 🎭 **Sophie Hatter** — *Howl's Moving Castle*
+> 🎭 **Schierke** — *Berserk*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
