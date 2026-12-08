@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Man fears the darkness, and so he scrapes away at the edges of it with fire. He creates life by diminishing the Darkness."*
+> 💬 *"A heart's a heavy burden."*
 >
-> 🎭 **Rei Ayanami** — *Neon Genesis Evangelion*
+> 🎭 **Sophie Hatter** — *Howl's Moving Castle*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
