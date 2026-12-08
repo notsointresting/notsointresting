@@ -160,10 +160,10 @@
 
 <h3 align="center">🤖 AI & Tech</h3>
 
-<!-- AI_NEWS:START -->- [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/) 
-- [The Download: OpenAI’s chief scientist has an AI slowdown plan](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/) 
-- [OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) 
-- [The Download: Air-breathing satellites and AI’s drug industry takeover](https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/) 
+<!-- AI_NEWS:START -->- [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/) 
+- [Energy Systems for the Future](https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/) 
+- [The Download: The retro tech revival and AI’s communication problem](https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/) 
+- [Why nostalgia and retro tech went mainstream this year](https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/) 
 <!-- AI_NEWS:END -->
 
 </td>
