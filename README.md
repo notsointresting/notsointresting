@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"No matter how strong, for a human to fight a monster means he has submerged his humanity and transformed himself into a greater monster."*
+> 💬 *"It's been a while... Byakuya-bo."*
 >
-> 🎭 **Schierke** — *Berserk*
+> 🎭 **Shihouin Yoruichi** — *Bleach*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
