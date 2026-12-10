@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Don't get me wrong. It's not like I'm worried about you. But if you don't come back I'll never forgive you."*
+> 💬 *"Seeing them as the same is wrong. It's a touchy subject, but the weight of something you bear with your own power and with someone else's are different."*
 >
-> 🎭 **Senjougahara Hitagi** — *Bakemonogatari*
+> 🎭 **Maiko Shuu** — *Nisekoi: False Love*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
