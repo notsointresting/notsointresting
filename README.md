@@ -160,10 +160,10 @@
 
 <h3 align="center">🤖 AI & Tech</h3>
 
-<!-- AI_NEWS:START -->- [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/) 
-- [Energy Systems for the Future](https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/) 
-- [The Download: The retro tech revival and AI’s communication problem](https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/) 
-- [Why nostalgia and retro tech went mainstream this year](https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/) 
+<!-- AI_NEWS:START -->- [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/) 
+- [Fraud prevention as a catalyst for growth](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/) 
+- [The Download: AI maps the world, and reverse game theory](https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/) 
+- [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/) 
 <!-- AI_NEWS:END -->
 
 </td>
