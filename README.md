@@ -160,10 +160,10 @@
 
 <h3 align="center">🤖 AI & Tech</h3>
 
-<!-- AI_NEWS:START -->- [The Download: An AI doomsday forecast and the end of gas stations](https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/) 
+<!-- AI_NEWS:START -->- [Four not-quite-breakthroughs that will shape 2027](https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/) 
+- [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) 
+- [The Download: An AI doomsday forecast and the end of gas stations](https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/) 
 - [The EV transition is coming. What happens to gas stations?](https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/) 
-- [Roundtables: What’s Working, What’s Changing, What’s Next in 2027](https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/) 
-- [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/) 
 <!-- AI_NEWS:END -->
 
 </td>
