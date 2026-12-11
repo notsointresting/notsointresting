@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Seeing them as the same is wrong. It's a touchy subject, but the weight of something you bear with your own power and with someone else's are different."*
+> 💬 *"You don't know anything. What the hell is up with you? Trying to be the hero? Feel like some all-powerful main character? So annoying! Why? When? Where? What? How will you do and just who will you become? You're just pretending by spouting your ideals! You have nothing! You won't become someone."*
 >
-> 🎭 **Maiko Shuu** — *Nisekoi: False Love*
+> 🎭 **Lawless** — *SERVAMP*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
