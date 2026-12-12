@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"To have the one you think is your ideal self standing in front of you, it's tough..."*
+> 💬 *"I don't want others to hear the words that I've been waiting anxiously for... I want to be the only one to hear them."*
 >
-> 🎭 **Yuuta Takemoto** — *Honey and Clover*
+> 🎭 **Takumi Usui** — *Maid Sama!*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
