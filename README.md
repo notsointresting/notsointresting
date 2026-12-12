@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"You don't know anything. What the hell is up with you? Trying to be the hero? Feel like some all-powerful main character? So annoying! Why? When? Where? What? How will you do and just who will you become? You're just pretending by spouting your ideals! You have nothing! You won't become someone."*
+> 💬 *"To have the one you think is your ideal self standing in front of you, it's tough..."*
 >
-> 🎭 **Lawless** — *SERVAMP*
+> 🎭 **Yuuta Takemoto** — *Honey and Clover*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
