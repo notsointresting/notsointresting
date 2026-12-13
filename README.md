@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"I don't want others to hear the words that I've been waiting anxiously for... I want to be the only one to hear them."*
+> 💬 *"Why torment yourself saying, "Eventually, someday?" How long have you been fighting with your thoughts clouded by that brand of sweet poison?"*
 >
-> 🎭 **Takumi Usui** — *Maid Sama!*
+> 🎭 **Rau Le Creuset** — *Mobile Suit Gundam SEED*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
