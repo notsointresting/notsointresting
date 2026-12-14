@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Why torment yourself saying, "Eventually, someday?" How long have you been fighting with your thoughts clouded by that brand of sweet poison?"*
+> 💬 *"A Coma doesn't exist, it is a preparatory research for the next life."*
 >
-> 🎭 **Rau Le Creuset** — *Mobile Suit Gundam SEED*
+> 🎭 **Fuura Kafuka** — *Sayonara, Zetsubou-Sensei*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
