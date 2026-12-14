@@ -160,10 +160,10 @@
 
 <h3 align="center">🤖 AI & Tech</h3>
 
-<!-- AI_NEWS:START -->- [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/) 
+<!-- AI_NEWS:START -->- [Doctors are getting paid $500 an hour to create AI clones of themselves](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) 
+- [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/) 
 - [The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/) 
 - [Four not-quite-breakthroughs that will shape 2027](https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/) 
-- [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) 
 <!-- AI_NEWS:END -->
 
 </td>
