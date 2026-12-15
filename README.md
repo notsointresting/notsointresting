@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"A Coma doesn't exist, it is a preparatory research for the next life."*
+> 💬 *"Where in this world can a sane man be found? We're the same. We're all the same. None of us understands what it means to love all. Or the meaning of life...Or the meaning of death...Or the meaning of our own battles."*
 >
-> 🎭 **Fuura Kafuka** — *Sayonara, Zetsubou-Sensei*
+> 🎭 **Canute** — *Vinland Saga*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
