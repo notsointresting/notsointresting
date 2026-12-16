@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Everyone gets help from someone else at some point in their lives. So someday, you should help someone too."*
+> 💬 *"If I can’t save one little girl right in front of me… Then how can I ever hope to be a hero who saves everyone?"*
 >
-> 🎭 **Suzuha Amane** — *Steins Gate*
+> 🎭 **Izuku Midoriya** — *My Hero Academia*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
