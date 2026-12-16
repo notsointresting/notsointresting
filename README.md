@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"If I can’t save one little girl right in front of me… Then how can I ever hope to be a hero who saves everyone?"*
+> 💬 *"[To Yuki] Liar! Moping around like a sad rat who lost his cheese!"*
 >
-> 🎭 **Izuku Midoriya** — *My Hero Academia*
+> 🎭 **Sohma Kyo** — *Fruits Basket*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
