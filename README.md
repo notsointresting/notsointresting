@@ -160,10 +160,10 @@
 
 <h3 align="center">🤖 AI & Tech</h3>
 
-<!-- AI_NEWS:START -->- [The Download: Teaching robots to move and the AI clone economy](https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/) 
-- [AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/) 
-- [We might be easier to clone than we think](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/) 
-- [The Download: AI clones of doctors and not-quite-breakthroughs](https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/) 
+<!-- AI_NEWS:START -->- [The Download: The internet’s bot takeover and introducing AI @ Work](https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/) 
+- [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/) 
+- [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/) 
+- [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) 
 <!-- AI_NEWS:END -->
 
 </td>
