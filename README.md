@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Where in this world can a sane man be found? We're the same. We're all the same. None of us understands what it means to love all. Or the meaning of life...Or the meaning of death...Or the meaning of our own battles."*
+> 💬 *"Everyone gets help from someone else at some point in their lives. So someday, you should help someone too."*
 >
-> 🎭 **Canute** — *Vinland Saga*
+> 🎭 **Suzuha Amane** — *Steins Gate*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
