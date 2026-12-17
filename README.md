@@ -160,10 +160,10 @@
 
 <h3 align="center">🤖 AI & Tech</h3>
 
-<!-- AI_NEWS:START -->- [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) 
+<!-- AI_NEWS:START -->- [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/) 
+- [The Download: AI’s year in 10 charts and China’s grip on rare earths](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/) 
+- [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) 
 - [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/) 
-- [The Download: The internet’s bot takeover and introducing AI @ Work](https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/) 
-- [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/) 
 <!-- AI_NEWS:END -->
 
 </td>
