@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Death is terrible for anyone. Young or old, good or evil, it's all the same. Death is impartial. There is no especially terrible death. That's why death is so fearsome. Your deeds, your age, your personality, your wealth, your beauty... They are all meaningless in the face of death."*
+> 💬 *"You probably do lose a lot, but that just means you need to fill what you lost with new things."*
 >
-> 🎭 **Sunako Kirishiki** — *Shiki*
+> 🎭 **Tsumugu Kihara** — *A Lull in the Sea*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
