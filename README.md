@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"You probably do lose a lot, but that just means you need to fill what you lost with new things."*
+> 💬 *"You shouldn't aim to be the one that gets chosen, but instead, the one that chooses."*
 >
-> 🎭 **Tsumugu Kihara** — *A Lull in the Sea*
+> 🎭 **Yoichi Isagi** — *Blue Lock*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
