@@ -160,10 +160,10 @@
 
 <h3 align="center">🤖 AI & Tech</h3>
 
-<!-- AI_NEWS:START -->- [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/) 
+<!-- AI_NEWS:START -->- [Why people aren’t always onboard with longevity research](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/) 
+- [The shocking methane math of the data center boom](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/) 
+- [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/) 
 - [The Download: AI’s year in 10 charts and China’s grip on rare earths](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/) 
-- [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) 
-- [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/) 
 <!-- AI_NEWS:END -->
 
 </td>
