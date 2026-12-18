@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Only a foolish human would attempt to rationalize emotion."*
+> 💬 *"You wanted revenge? You're just making other people as miserable as you. Revenge is just the path you took to escape your suffering."*
 >
-> 🎭 **Makina** — *Brynhildr in the Darkness*
+> 🎭 **Kurosaki Ichigo** — *Bleach*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
