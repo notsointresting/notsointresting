@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"You shouldn't aim to be the one that gets chosen, but instead, the one that chooses."*
+> 💬 *"Only a foolish human would attempt to rationalize emotion."*
 >
-> 🎭 **Yoichi Isagi** — *Blue Lock*
+> 🎭 **Makina** — *Brynhildr in the Darkness*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
