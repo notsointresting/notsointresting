@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"You wanted revenge? You're just making other people as miserable as you. Revenge is just the path you took to escape your suffering."*
+> 💬 *"The moon does not mourn over the dead. What it does is shine light on the truth."*
 >
-> 🎭 **Kurosaki Ichigo** — *Bleach*
+> 🎭 **Shinichi Kudou** — *Case Closed*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
