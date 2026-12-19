@@ -161,7 +161,7 @@
 <h3 align="center">🤖 AI & Tech</h3>
 
 <!-- AI_NEWS:START -->- [The Download: Changing Hollywood’s longevity narrative](https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/) 
-- [Why people aren’t always onboard with longevity research](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/) 
+- [Why people aren’t always on board with longevity research](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/) 
 - [The shocking methane math of the data center boom](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/) 
 - [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/) 
 <!-- AI_NEWS:END -->
