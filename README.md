@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Even if it's a rule... whether or not I follow it is up to me. Whether I obey the rule or break it and get killed by my comrades... is my choice."*
+> 💬 *"Everytime Otani says or does something, I end up going to heaven, or hell."*
 >
-> 🎭 **Teresa** — *Claymore*
+> 🎭 **Risa Koizumi** — *Lovely Complex*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
