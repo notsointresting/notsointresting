@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"The moon does not mourn over the dead. What it does is shine light on the truth."*
+> 💬 *"Even if it's a rule... whether or not I follow it is up to me. Whether I obey the rule or break it and get killed by my comrades... is my choice."*
 >
-> 🎭 **Shinichi Kudou** — *Case Closed*
+> 🎭 **Teresa** — *Claymore*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
