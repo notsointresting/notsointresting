@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Everytime Otani says or does something, I end up going to heaven, or hell."*
+> 💬 *"Fear isn't evil, it only allows us to learn our own weaknesses. When we learn our weakness, people can grow stronger and kinder."*
 >
-> 🎭 **Risa Koizumi** — *Lovely Complex*
+> 🎭 **Gildarts Clive** — *Fairy Tail*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
