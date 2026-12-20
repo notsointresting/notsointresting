@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"It's quite easy for humans to become adults, but to always have a child-like heart that makes everything joyful isn't such an easy task."*
+> 💬 *"You were like a bomb, one wrong move and I might have lost you again."*
 >
-> 🎭 **Hattori Zenzou** — *Gintama*
+> 🎭 **Hayashida Nana** — *Golden Time*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
