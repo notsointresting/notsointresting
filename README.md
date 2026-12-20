@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Everyday was the same. Deep down, I felt bored. But it wasn't the days that felt boring. It was being just like everyone else."*
+> 💬 *"It's quite easy for humans to become adults, but to always have a child-like heart that makes everything joyful isn't such an easy task."*
 >
-> 🎭 **Sorata Kanda** — *The Pet Girl of Sakurasou*
+> 🎭 **Hattori Zenzou** — *Gintama*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
