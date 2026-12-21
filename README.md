@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"All the more reason to dissect one, before the whole species dies off."*
+> 💬 *"Smiles and laughter are always good, but never forget your Poker Face!"*
 >
-> 🎭 **Franken Stein** — *Soul Eater*
+> 🎭 **Kaitou Kid** — *Case Closed*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
