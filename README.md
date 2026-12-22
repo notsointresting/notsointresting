@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Smiles and laughter are always good, but never forget your Poker Face!"*
+> 💬 *"Life and death come and go like marionettes dancing on a table. Once their stings are cut, they easily crumble."*
 >
-> 🎭 **Kaitou Kid** — *Case Closed*
+> 🎭 **Ghost in the Shell 2: Innocence** — *Ghost in the Shell 2: Innocence*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
