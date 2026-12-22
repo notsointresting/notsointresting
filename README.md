@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Life and death come and go like marionettes dancing on a table. Once their stings are cut, they easily crumble."*
+> 💬 *"Don't mess with me!... Then I'll solve the 'Wave' problem my own way!"*
 >
-> 🎭 **Ghost in the Shell 2: Innocence** — *Ghost in the Shell 2: Innocence*
+> 🎭 **Naofumi Iwatani** — *The Rising of the Shield Hero*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
