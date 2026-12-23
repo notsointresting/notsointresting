@@ -160,10 +160,10 @@
 
 <h3 align="center">🤖 AI & Tech</h3>
 
-<!-- AI_NEWS:START -->- [This astrophysicist’s techniques could reveal the very first stars](https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/) 
-- [The Download: The year’s worst tech and biology’s AI reckoning](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/) 
-- [AI in science: 5 existential questions, answered](https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/) 
-- [MIT Technology Review’s most popular stories of 2026](https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/) 
+<!-- AI_NEWS:START -->- [The problem with crop-based jet fuel](https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/) 
+- [See the data behind our investigation of deaths at the border](https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/) 
+- [Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/) 
+- [The Download: Science’s existential AI crisis and the right to know](https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/) 
 <!-- AI_NEWS:END -->
 
 </td>
