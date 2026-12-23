@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Education is making people realize things."*
+> 💬 *"Neither terrorism nor occultism have ever impacted history in any constructive way."*
 >
-> 🎭 **Masamichi Yaga** — *Jujutsu Kaisen*
+> 🎭 **Yang Wenli** — *Legend of the Galactic Heroes*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
