@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Of what worth is a king who fails to protect the powerless?"*
+> 💬 *"Education is making people realize things."*
 >
-> 🎭 **Saber** — *Fate/Zero*
+> 🎭 **Masamichi Yaga** — *Jujutsu Kaisen*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
