@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Don't mess with me!... Then I'll solve the 'Wave' problem my own way!"*
+> 💬 *"Of what worth is a king who fails to protect the powerless?"*
 >
-> 🎭 **Naofumi Iwatani** — *The Rising of the Shield Hero*
+> 🎭 **Saber** — *Fate/Zero*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
