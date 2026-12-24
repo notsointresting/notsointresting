@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Enemies Are Enemies...We're Only Using Them."*
+> 💬 *"Remember that a sword held by someone who is about to die… will never be able to protect anything."*
 >
-> 🎭 **Aki Hayakawa** — *Chainsaw Man*
+> 🎭 **Kuchiki Byakuya** — *Bleach*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
