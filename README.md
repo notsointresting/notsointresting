@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Neither terrorism nor occultism have ever impacted history in any constructive way."*
+> 💬 *"Enemies Are Enemies...We're Only Using Them."*
 >
-> 🎭 **Yang Wenli** — *Legend of the Galactic Heroes*
+> 🎭 **Aki Hayakawa** — *Chainsaw Man*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
