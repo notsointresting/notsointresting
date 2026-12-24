@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"(after Pikachu accidentally zaps her bike to a crisp) My bike's been barbecued!!"*
+> 💬 *"Can't whistle, so I just say the words wheet-whoo."*
 >
-> 🎭 **Haruka** — *Pokémon*
+> 🎭 **Fay D. Flourite** — *Tsubasa RESERVoir CHRoNiCLE*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
