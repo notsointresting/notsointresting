@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Remember that a sword held by someone who is about to die… will never be able to protect anything."*
+> 💬 *"(after Pikachu accidentally zaps her bike to a crisp) My bike's been barbecued!!"*
 >
-> 🎭 **Kuchiki Byakuya** — *Bleach*
+> 🎭 **Haruka** — *Pokémon*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
