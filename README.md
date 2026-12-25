@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Where do they draw the line? If Heroes are supposed to save people, then was Jin not considered a person? Will they kill me too? That’s what I want to ask Izuku and Ochaco. Depending on their answer I’ll be fine."*
+> 💬 *"There's a limit to the amount of pleasure a person can obtain. But pleasure brought out by intellect is infinite."*
 >
-> 🎭 **Toga Himiko** — *My Hero Academia*
+> 🎭 **Kouzaburou Touma** — *Psycho-Pass*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
