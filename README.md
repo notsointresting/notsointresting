@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"If you ever feel like dying to help the universe, just let me know. I'll be waiting."*
+> 💬 *"Where do they draw the line? If Heroes are supposed to save people, then was Jin not considered a person? Will they kill me too? That’s what I want to ask Izuku and Ochaco. Depending on their answer I’ll be fine."*
 >
-> 🎭 **Kyubee** — *Puella Magi Madoka Magica*
+> 🎭 **Toga Himiko** — *My Hero Academia*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
