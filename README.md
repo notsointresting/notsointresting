@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"I have no fear of death. It just means dreaming in silence. A dream that lasts for eternity"*
+> 💬 *"I have no intention of risking my own life to save someone I had no intention of saving in the first place."*
 >
-> 🎭 **Vincent Volaju** — *Cowboy Bebop*
+> 🎭 **Megumi Fushiguro** — *Jujutsu Kaisen*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
