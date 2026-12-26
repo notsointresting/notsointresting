@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"I have no intention of risking my own life to save someone I had no intention of saving in the first place."*
+> 💬 *"A heart's a heavy burden."*
 >
-> 🎭 **Megumi Fushiguro** — *Jujutsu Kaisen*
+> 🎭 **Sophie Hatter** — *Howl's Moving Castle*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
