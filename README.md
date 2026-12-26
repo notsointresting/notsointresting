@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"There's a limit to the amount of pleasure a person can obtain. But pleasure brought out by intellect is infinite."*
+> 💬 *"I'm warning you. You so much as bruise what you hold in your hand and I will show you pain. The hue of your soul will cease to matter, because you will not be judged when you die, you will no longer to exist."*
 >
-> 🎭 **Kouzaburou Touma** — *Psycho-Pass*
+> 🎭 **Kurama** — *Yu Yu Hakusho*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
