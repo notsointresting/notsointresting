@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"I'm warning you. You so much as bruise what you hold in your hand and I will show you pain. The hue of your soul will cease to matter, because you will not be judged when you die, you will no longer to exist."*
+> 💬 *"I have no fear of death. It just means dreaming in silence. A dream that lasts for eternity"*
 >
-> 🎭 **Kurama** — *Yu Yu Hakusho*
+> 🎭 **Vincent Volaju** — *Cowboy Bebop*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
