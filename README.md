@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"My life after losing her... Is it over as well? The days I spent satisfied with the happiness I never noticed... Those times had passed away. For me... There's nothing left at all."*
+> 💬 *"Don't believe in the me that believe in you, don't believe in the you that believes in me, believe in yourself who believes in you!"*
 >
-> 🎭 **Yuzuru Otonashi** — *Angel Beats!*
+> 🎭 **Kamina** — *Gurren Lagann*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
