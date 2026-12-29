@@ -149,10 +149,10 @@
 
 <h3 align="center">🔒 Cybersecurity</h3>
 
-<!-- CYBER_NEWS:START -->- [Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html) 
-- [Intruder Breached Mistral AI&#39;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html) 
-- [Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html) 
-- [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html) 
+<!-- CYBER_NEWS:START -->- [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html) 
+- [React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html) 
+- [Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html) 
+- [CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package&#39;s SVG Logo](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html) 
 <!-- CYBER_NEWS:END -->
 
 </td>
