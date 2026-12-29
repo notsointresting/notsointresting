@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"If this is the path you choose to walk... I will not interfere. But if you turn the people against you... Will you be able to function as a hero? This worries me. But if you ever get in a tight spot... I will be there."*
+> 💬 *"When I saw him struggling, with the odds stacked against him… it got me thinking… Who protects the heroes when they need protecting?"*
 >
-> 🎭 **Genos** — *One Punch Man*
+> 🎭 **Ochako Uraraka** — *My Hero Academia*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
