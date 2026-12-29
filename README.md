@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"When I saw him struggling, with the odds stacked against him… it got me thinking… Who protects the heroes when they need protecting?"*
+> 💬 *"You guys are a team, you have to work together if you want to do anything! One person can't make a decision without the other, you decide together and you fight together!"*
 >
-> 🎭 **Ochako Uraraka** — *My Hero Academia*
+> 🎭 **Tsubaki Nakatsukasa** — *Soul Eater*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
