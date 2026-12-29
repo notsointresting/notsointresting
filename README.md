@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Ichigo...We can't...Watch any longer...Eachother's backs...I just can't...I just can't help you out anymore."*
+> 💬 *"If this is the path you choose to walk... I will not interfere. But if you turn the people against you... Will you be able to function as a hero? This worries me. But if you ever get in a tight spot... I will be there."*
 >
-> 🎭 **Yasutora Sado** — *Bleach*
+> 🎭 **Genos** — *One Punch Man*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
