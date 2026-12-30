@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"You guys are a team, you have to work together if you want to do anything! One person can't make a decision without the other, you decide together and you fight together!"*
+> 💬 *"Why didn't you take me with you!? Yoruichi?"*
 >
-> 🎭 **Tsubaki Nakatsukasa** — *Soul Eater*
+> 🎭 **Soi Fon** — *Bleach*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
