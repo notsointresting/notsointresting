@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Why didn't you take me with you!? Yoruichi?"*
+> 💬 *"Fright is about the feeling that you will die. The true meaning of terror doesn't lie in a static condition, but in a change."*
 >
-> 🎭 **Soi Fon** — *Bleach*
+> 🎭 **Caster** — *Fate/Zero*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
