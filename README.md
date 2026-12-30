@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"Fright is about the feeling that you will die. The true meaning of terror doesn't lie in a static condition, but in a change."*
+> 💬 *"If an angelic being fell from the sky and tried to live in this world of ours, I think even they would commit many wrongs."*
 >
-> 🎭 **Caster** — *Fate/Zero*
+> 🎭 **Juuzou Suzuya** — *Tokyo Ghoul*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
