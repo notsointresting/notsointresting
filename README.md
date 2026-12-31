@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"In this world, filled with violence, blood and scheming, the promise we made on that day was my one and only refuge."*
+> 💬 *"The past makes you wanna die out of regret and future makes you depressed out of anxiety. So by elimination, the present is likely the happiest time."*
 >
-> 🎭 **Mina Tepeş** — *Dance in the Vampire Bund*
+> 🎭 **Hachiman Hikigaya** — *My Teen Romantic Comedy SNAFU TOO!*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
