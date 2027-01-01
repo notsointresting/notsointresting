@@ -160,10 +160,10 @@
 
 <h3 align="center">🤖 AI & Tech</h3>
 
-<!-- AI_NEWS:START -->- [How Copenhagen charts a path forward for clean shipping](https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/) 
+<!-- AI_NEWS:START -->- [Until breathing feels good](https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/) 
+- [How Copenhagen charts a path forward for clean shipping](https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/) 
 - [Job titles of the future: Neural implant trainer](https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/) 
 - [Here are the climate highs and lows of 2026](https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/) 
-- [Roundtables: Unveiling the 10 Breakthrough Technologies of 2027](https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/) 
 <!-- AI_NEWS:END -->
 
 </td>
