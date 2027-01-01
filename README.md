@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"How does one figure out if they're in love with a member of the opposite sex?"*
+> 💬 *"I don't wanna see your face ever again. Keep that helmet on until you die."*
 >
-> 🎭 **Koyomi Araragi** — *Bakemonogatari*
+> 🎭 **Kurogane** — *Tsubasa RESERVoir CHRoNiCLE*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
