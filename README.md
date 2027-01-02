@@ -149,10 +149,10 @@
 
 <h3 align="center">🔒 Cybersecurity</h3>
 
-<!-- CYBER_NEWS:START -->- [New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html) 
-- [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) 
-- [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html) 
-- [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) 
+<!-- CYBER_NEWS:START -->- [Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html) 
+- [Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses](https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html) 
+- [Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html) 
+- [New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html) 
 <!-- CYBER_NEWS:END -->
 
 </td>
