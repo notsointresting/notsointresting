@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"I don't wanna see your face ever again. Keep that helmet on until you die."*
+> 💬 *"You guys can’t even act without a group. The hell do you want?"*
 >
-> 🎭 **Kurogane** — *Tsubasa RESERVoir CHRoNiCLE*
+> 🎭 **Mikey** — *Tokyo Revengers*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
