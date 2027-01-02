@@ -270,9 +270,9 @@
 ### 🎌 Random Anime Quote
 
 <!-- ANIME_QUOTE:START -->
-> 💬 *"You guys can’t even act without a group. The hell do you want?"*
+> 💬 *"Our injuries will heal as long as we're alive. But the scars will remain."*
 >
-> 🎭 **Mikey** — *Tokyo Revengers*
+> 🎭 **Allen Walker** — *D.Gray-man*
 <!-- ANIME_QUOTE:END -->
 
 <sub>🔄 Updates every 4 hours via GitHub Actions</sub>
